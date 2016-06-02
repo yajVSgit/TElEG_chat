@@ -99,7 +99,8 @@ var execute = (bot, msg, args) => {
       request(_url, (err, res, html) => {
         parseResponse(err, res, html, args, bot, msg, _url);
       });
-    } catch (e) {
+    }
+    catch (e) {
       bot.sendMessage(msg.chat.id, messages.communicationError.replace("%e%", e), pm);
     }
   }
