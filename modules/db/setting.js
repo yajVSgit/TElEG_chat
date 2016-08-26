@@ -12,10 +12,6 @@ const jsonSchema = {
 
 const settingSchema = new Schema(jsonSchema);
 
-settingSchema.virtual('name').get(function () {
-  return "De " + this.from + " para " + this.to;
-});
-
 const Setting = mongoose.model('Setting', settingSchema, 'settings');
 
 const callback = (err, data) => {
